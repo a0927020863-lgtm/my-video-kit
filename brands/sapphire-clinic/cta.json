@@ -1,5 +1,25 @@
 {
-  "question": "想了解哪種方式適合自己？",
-  "action": "建議先和醫師討論，依個人狀況評估。",
-  "keyword": ""
+  "question": "看完想問醫師的問題嗎？",
+  "action": "先把想問的存起來，下次諮詢就知道從哪裡問。",
+  "keyword": "存起來",
+  "variants": {
+    "education": {
+      "use_for": "衛教影片",
+      "question": "看完想問醫師的問題嗎？",
+      "action": "先把想問的存起來，下次諮詢就知道從哪裡問。",
+      "keyword": "存起來"
+    },
+    "procedure_or_case": {
+      "use_for": "療程或案例影片",
+      "question": "想知道哪種方式適合你嗎？",
+      "action": "想了解自己適合哪種方式，可以預約醫師評估。",
+      "keyword": "預約評估"
+    }
+  },
+  "booking": {
+    "line": "@sapphire.clinic",
+    "ig": "@sapphire.clinic"
+  },
+  "endcard": "assets/logo-color.png（深色底改用 logo-white.png）＋ IG @sapphire.clinic ＋ 預約 LINE @sapphire.clinic",
+  "note": "依影片類型擇一使用。question 和 keyword 是依 action 原句補的，請確認。片尾同時放 IG 與預約 LINE。"
 }
