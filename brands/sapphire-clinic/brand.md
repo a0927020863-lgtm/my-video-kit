@@ -47,3 +47,9 @@ Logo 是深藍（約 `#04205C`）配粉色底（約 `#E4D0D0`），和上面的�
 
 - 片尾 Logo 置中，寬度約 720～800px，周圍留白至少一個 Logo 高度，整體放在 y 250～1670 之間
 - 影片中段不放 Logo，只放片尾
+
+## Pixabay 照片素材
+
+- 腳本確認後，分鏡需要日常情境、空間或物件照片時，優先到 [Pixabay Photos](https://pixabay.com/photos/) 依畫面需求搜尋，挑選可用的單張素材。圖解仍是主要畫面，照片用於補充情境。
+- 使用前確認素材頁與 [Pixabay Content License](https://pixabay.com/service/license-summary/)。診所影片優先選無可辨識人物、無第三方商標的素材，並避免讓素材看起來像診所實景、真實患者或療程成果。
+- 下載後使用本地素材檔渲染。把素材原頁、作者和使用段落記在該影片的 `storyboard/sources.md`。遇到存取或授權限制，改用品牌圖示或診所提供的素材。
